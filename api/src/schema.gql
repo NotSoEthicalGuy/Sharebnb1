@@ -1,0 +1,81 @@
+# ------------------------------------------------------
+# THIS FILE WAS AUTOMATICALLY GENERATED (DO NOT MODIFY)
+# ------------------------------------------------------
+
+type AnalyticsData {
+  averageRating: Float!
+  bookingsByMonth: [BookingMonthType!]!
+  topProperties: [PropertyAnalytics!]!
+  totalBookings: Int!
+  totalProperties: Int!
+  totalRevenue: Float!
+}
+
+type BookingMonthType {
+  count: Int!
+  month: String!
+  revenue: Float!
+}
+
+type BookingType {
+  check_in: String!
+  check_out: String!
+  id: Int!
+  property: PropertyType
+  property_id: Int!
+  status: String!
+  total_price: Float!
+}
+
+type DashboardData {
+  averageRating: Float!
+  bookings: [BookingType!]!
+  properties: [PropertyType!]!
+  reviews: [ReviewType!]!
+  totalBookings: Int!
+  totalProperties: Int!
+  totalRevenue: Float!
+  user: UserType!
+}
+
+type PropertyAnalytics {
+  averageRating: Float!
+  occupancyRate: Float!
+  propertyId: Int!
+  propertyTitle: String!
+  totalBookings: Int!
+  totalRevenue: Float!
+  views: Int!
+}
+
+type PropertyType {
+  average_rating: Float
+  city: String!
+  id: Int!
+  price_per_night: Float!
+  title: String!
+}
+
+type Query {
+  propertyAnalytics(propertyId: Float): AnalyticsData!
+  searchProperties(city: String, country: String, guests: Float, limit: Float = 20, maxPrice: Float, minPrice: Float, offset: Float = 0): [PropertyAnalytics!]!
+  userDashboard: DashboardData!
+}
+
+type ReviewType {
+  id: Int!
+  property: PropertyType
+  property_id: Int!
+  rating: Int!
+  review_text: String
+}
+
+type UserType {
+  bio: String
+  email: String!
+  id: Int!
+  is_host: Boolean!
+  is_verified: Boolean!
+  name: String!
+  phone: String
+}
