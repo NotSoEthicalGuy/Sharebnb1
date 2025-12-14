@@ -9,6 +9,8 @@
 
 **A full-stack property rental platform similar to Airbnb, built with modern web technologies**
 
+🔗 **Repository**: [https://github.com/NotSoEthicalGuy/Sharebnb1](https://github.com/NotSoEthicalGuy/Sharebnb1)
+
 [Features](#-features) • [Tech Stack](#-tech-stack) • [Installation](#-installation) • [API Documentation](#-api-documentation) • [Project Structure](#-project-structure)
 
 </div>
